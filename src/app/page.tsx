@@ -11,9 +11,9 @@ export default async function Home() {
           </h1>
 
           <div className="mt-6 flex items-center justify-between rounded-lg border border-gray-200 bg-gray-50 px-4 py-3">
-            <span className="text-sm font-medium text-gray-700">Notice</span>
+            <span className="text-sm font-medium text-gray-700">EGM-Notice</span>
             <Link
-              href="/blank.pdf"
+              href="/EGM-Notice.pdf"
               target="_blank"
               rel="noreferrer"
               className="rounded-md bg-blue-600 px-3 py-1 text-sm font-medium text-white hover:bg-blue-700"
